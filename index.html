@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+</head>
+<body bgcolor="gray">
+
+    <center>
+        <h2 style="font-family: Arial, sans-serif; color: #0a3d62;">Calculator</h2>
+
+        <input type="text" id="display" disabled 
+               style="width: 240px; height: 50px; font-size: 22px; text-align: right; background-color: #ffffff; border: 2px solid #0a3d62; border-radius: 5px;"><br><br>
+
+        <table cellspacing="5">
+            <tr>
+                <td><button onclick="press('7')" style="width: 50px; height: 50px; font-size: 18px;">7</button></td>
+                <td><button onclick="press('8')" style="width: 50px; height: 50px; font-size: 18px;">8</button></td>
+                <td><button onclick="press('9')" style="width: 50px; height: 50px; font-size: 18px;">9</button></td>
+                <td><button onclick="press('/')" style="width: 50px; height: 50px; font-size: 18px;">/</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="press('4')" style="width: 50px; height: 50px; font-size: 18px;">4</button></td>
+                <td><button onclick="press('5')" style="width: 50px; height: 50px; font-size: 18px;">5</button></td>
+                <td><button onclick="press('6')" style="width: 50px; height: 50px; font-size: 18px;">6</button></td>
+                <td><button onclick="press('*')" style="width: 50px; height: 50px; font-size: 18px;">*</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="press('1')" style="width: 50px; height: 50px; font-size: 18px;">1</button></td>
+                <td><button onclick="press('2')" style="width: 50px; height: 50px; font-size: 18px;">2</button></td>
+                <td><button onclick="press('3')" style="width: 50px; height: 50px; font-size: 18px;">3</button></td>
+                <td><button onclick="press('-')" style="width: 50px; height: 50px; font-size: 18px;">-</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="press('0')" style="width: 50px; height: 50px; font-size: 18px;">0</button></td>
+                <td><button onclick="press('.')" style="width: 50px; height: 50px; font-size: 18px;">.</button></td>
+                <td><button onclick="calculate()" style="width: 50px; height: 50px; font-size: 18px;">=</button></td>
+                <td><button onclick="press('+')" style="width: 50px; height: 50px; font-size: 18px;">+</button></td>
+            </tr>
+            <tr>
+                <td colspan="4">
+                    <button onclick="clearDisplay()" style="width: 215px; height: 50px; font-size: 18px;">CLEAR</button>
+                </td>
+            </tr>
+        </table>
+    </center>
+
+    <script src="script.js"></script>
+</body>
+</html>
